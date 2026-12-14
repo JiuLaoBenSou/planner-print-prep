@@ -1,0 +1,14 @@
+#scale-tool {background:#f6f8fa;border:1px solid #d0d7de;border-radius:6px;padding:18px}
+.scale-fields {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,218px),1fr));gap:14px}
+#scale-tool label {margin:0;min-width:0;display:block}
+#scale-tool :is(input,select) {display:block;background:white;width:100%;font-size:14px}
+.scale-answer {display:flex;align-items:center;gap:22px;padding:20px 0}
+#fit-percent {font-size:28px;line-height:1.25;color:#0550ae;font-variant-numeric:tabular-nums}
+#fit-explanation {margin:4px 0 0}
+.scale-paper {width:82px;flex:none;position:relative;background:linear-gradient(to right,#ffdf88 var(--strip),white var(--strip));outline:1px solid #8c959f}
+.scale-paper div {position:absolute;border:1px solid #0969da;background:repeating-linear-gradient(#ddf4ff 0 10px,#b6e3ff 10px 11px)}
+@media(max-width:480px) {
+  #scale-tool {padding:14px}
+  .scale-answer {gap:14px}
+  .scale-paper {width:60px}
+}
